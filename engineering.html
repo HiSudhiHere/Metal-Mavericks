@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Engineering | Metal Mavericks FTC #24905</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
+
+</head>
+
+<body>
+
+<!-- BACKGROUND -->
+<canvas id="mm-bg"></canvas>
+
+<!-- NAVBAR -->
+<header class="navWrap">
+  <nav class="nav">
+    <a class="brand" href="index.html">
+      <span class="brandMark"></span>
+      <span class="brandText">METAL MAVERICKS</span>
+      <span class="brandSub">FTC #24905</span>
+    </a>
+    <div class="links">
+      <a class="link" href="index.html">Home</a>
+      <a class="link isActive" href="engineering.html">Engineering</a>
+      <a class="link" href="programming.html">Programming</a>
+      <a class="link" href="outreach.html">Outreach</a>
+      <a class="link" href="contact.html">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main class="page">
+
+<!-- The HIGHLIGHTED NAME OF DIFFERENT PAGE -->
+  <center style="background-color: #441a1a; padding: 20px;">
+      <div class="heroTitlePlate popIn">
+        <h1 class="heroTitle">
+          ENGINEERING
+        </h1>
+        <div class="heroMeta">
+          <div class="heroTag">The entire Robot Overview</div>
+        </div>
+        <div class="heroSub">
+Key subsystems: Shooter, Intake, Drivetrain, Custom Chassis, Odometry & Limelight.</div>
+      </center>
+
+
+<!-- ROBOT IMAGE -->
+<section class="section sectionDark">
+  <div class="wrap" style="display: grid;grid-template-columns: auto auto ;justify-items:center;">
+    <img class="imageBox reveal" src="images/robot.png" style="height:350px;">
+    <div style="font-size: 100px; font-family: Orbitron, Inter, sans-serif;;" class="fill-on-hover">This<br>Is<br> META-REX </div>
+  </div>
+</section>
+
+<!-- PARTS -->
+<section class="section sectionSlate" style="background-color: #901616;">
+  <div class="wrap">
+    <div class="sectionHead reveal">
+      <div class="kicker">PARTS</div>
+      <h2 class="h2">Subsystem Breakdown</h2>
+    </div>
+
+    <div class="grid">
+
+      <div class="card reveal">
+        <h3 class="cardTitle red">SHOOTER</h3>
+        <p>800g wheel, fixed 45°. 2 GoBilda 6000 RPM motors. Triple wheel system.</p>
+        <p>Switched from adjustable to fixed angle for simplicity and reliability.</p>
+        <img class="imgBox" src="images/shooter.png">
+      </div>
+
+      <div class="card reveal">
+        <h3 class="cardTitle blue">INTAKE</h3>
+        <p>Rubber band based self-centering intake using tension.</p>
+        <p>Pros: Centering & performance. Cons: Rubber wear.</p>
+        <img class="imgBox" src="images/intake.png">
+      </div>
+
+      <div class="card reveal">
+        <h3 class="cardTitle gold">CHASSIS</h3>
+        <p>7075 Aluminium, low CG, fully custom.</p>
+        <p>Compact, rigid, serviceable.</p>
+        <img class="imgBox" src="images/Chasis.png">
+      </div>
+
+      <div class="card reveal">
+        <h3 class="cardTitle purple">DRIVETRAIN</h3>
+        <p>Quad motor mecanum drivetrain.</p>
+        <p>Pros: Mobility. Cons: Cost, ~70% strafe efficiency.</p>
+        <img class="imgBox" src="images/drivetrain.png">
+      </div>
+      
+      <!-- <div class="card reveal">
+        <h3 class="cardTitle gray">EXTRA</h3>
+        <p>Reserved for future upgrade.</p>
+        <div class="imgBox">[ future part ]</div>
+      </div>-->
+
+    </div>
+  </div>
+</section>
+
+<!-- DESIGN PROCESS -->
+<section class="section sectionDark">
+  <div class="wrap">
+    <div class="sectionHead reveal">
+      <div class="kicker">DESIGN PROCESS</div>
+      <h2 class="h2">Iteration & Testing</h2>
+    </div>
+
+    <div class="story reveal">
+      Dogfight drills. Scramble → Hard Deck → Dogfight.  
+      Version 1 → Version 2 → Vertical shooter upgrade.
+    </div>
+
+    <div class="story reveal">
+      Switched to fixed shooter. Tripled shooter weight. Improved intake length.  
+      Result: 309% improvement in cycle time.
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div>
+    <strong>METAL MAVERICKS</strong><br/>
+    FTC #24905
+  </div>
+  <div>© 2025–2026 Metal Mavericks</div>
+</footer>
+
+</main>
+
+<!-- ======================= -->
+<!-- STYLE -->
+<!-- ======================= -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800;900&family=Inter:wght@400;600;800&display=swap');
+/**heroooooo*/
+    /* HERO */
+    .hero{
+      position:relative;
+      min-height: 200px;
+      padding-top: 96px;
+      display:grid;
+      place-items:center;
+      overflow:hidden;
+      z-index:1;
+      background:
+        radial-gradient(900px 520px at 10% 10%, rgba(78, 74, 30, 0.16), transparent 55%),
+        radial-gradient(900px 520px at 90% 0%, rgba(0,0,0,.22), transparent 60%),
+        linear-gradient(180deg, #9b9b9b, #000000);
+      border-bottom: 6px solid rgba(0,0,0,.24);
+    }
+
+    .heroMarquee{
+      position:absolute;
+      inset:0;
+      pointer-events:none;
+      opacity: .22;
+      mix-blend-mode: multiply;
+      filter: contrast(1.05);
+    }
+    .marqueeRow{
+      position:absolute;
+      left:-20%;
+      top: 18%;
+      white-space:nowrap;
+      font-family: Orbitron, Inter, sans-serif;
+      font-weight: 900;
+      font-size: clamp(22px, 3vw, 44px);
+      letter-spacing:.14em;
+      color: rgba(0,0,0,.88);
+      transform: rotate(-6deg);
+      animation: marquee 14s linear infinite;
+    }
+    .marqueeRow2{
+      top: 56%;
+      opacity: .9;
+      animation-duration: 18s;
+      transform: rotate(7deg);
+    }
+    @keyframes marquee{
+      0%{ transform: translateX(0) rotate(-6deg); }
+      100%{ transform: translateX(-40%) rotate(-6deg); }
+    }
+    @keyframes marquee2{
+      0%{ transform: translateX(0) rotate(7deg); }
+      100%{ transform: translateX(-40%) rotate(7deg); }
+    }
+
+    .heroInner{
+      position:relative;
+      z-index:2;
+      width:min(var(--max), 92vw);
+      display:grid;
+      gap: 18px;
+      justify-items:center;
+      text-align:center;
+      padding: 26px 10px 34px 10px;
+    }
+
+    .heroTitlePlate{
+      background: rgba(159, 8, 8, 0.86);
+      border: 1px solid rgba(70, 56, 18, 0.86);
+      border-radius: 28px;
+      padding: 25px 25px 20px 20px;
+      box-shadow: 0 22px 70px rgba(0,0,0,.45);
+      max-width: 1000px;
+    }
+    .heroTitle{
+      margin:0;
+      font-family: Orbitron, Inter, sans-serif;
+      font-weight: 900;
+      letter-spacing: .12em;
+      font-size: clamp(44px, 7.2vw, 112px);
+      line-height: .88;
+      color: #ffffff;
+      text-transform: uppercase;
+    }
+
+    .heroMeta{
+      display:flex;
+      gap: 10px;
+      justify-content:center;
+      align-items:baseline;
+      margin-top: 10px;
+    }
+    .heroTag{
+      font-family: Orbitron, Inter, sans-serif;
+      font-weight: 900;
+      letter-spacing:.14em;
+      font-size: 12px;
+      padding: 8px 10px;
+      border-radius: 999px;
+      background: rgba(198, 153, 75, 0.662);
+      border: 1px solid rgba(163, 143, 87, 0.632);
+      color: rgba(255,255,255,.92);
+    }
+    .heroNum{
+      font-family: Orbitron, Inter, sans-serif;
+      font-weight: 900;
+      letter-spacing:.08em;
+      font-size: 18px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(255,43,58,.18);
+      border: 1px solid rgba(255,43,58,.26);
+      color: rgba(255,255,255,.95);
+    }
+    .heroSub{
+      margin-top: 10px;
+      font-size: 14px;
+      color: rgba(255,255,255,.82);
+      letter-spacing:.04em;
+    }
+
+    .heroLogoCard{
+      width: min(720px, 92vw);
+      background: rgba(255,255,255,.10);
+      border: 1px solid rgba(0,0,0,.22);
+      border-radius: 24px;
+      padding: 16px;
+      box-shadow: 0 18px 50px rgba(0,0,0,.34);
+      transform-style: preserve-3d;
+    }
+/**heheheheh*/
+:root{
+  --bg:#05060b;
+  --card:#0b1022;
+  --text:#f3f6ff;
+  --muted:#aab2c8;
+  --blue:#2b6bff;
+  --red:#ff2b3a;
+  --gold:#f6c945;
+  --purple:#a56bff;
+  --gray:#9aa3b2;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter, sans-serif;
+  background:#05060b;
+  color:var(--text);
+}
+
+#mm-bg{
+  position:fixed; inset:0; z-index:0;
+  opacity:.2;
+}
+
+.page{ position:relative; z-index:1; padding-top:100px;}
+
+.navWrap{
+  position:fixed; top:0; left:0; right:0; z-index:10;
+  background:rgba(0,0,0,.8);
+  padding:12px;
+}
+.nav{
+  max-width:1100px; margin:auto;
+  display:flex; justify-content:space-between; align-items:center;
+}
+.brand{ color:white; text-decoration:none; font-family:Orbitron; font-weight:900; letter-spacing:.12em;}
+.links a{ color:#ccc; text-decoration:none; margin-left:14px; font-weight:700;}
+.links .isActive{ color:var(--red); }
+
+.section{ padding:60px 16px; }
+.sectionDark{ background:#05060b;}
+.sectionSlate{ background:#0b1022;}
+
+.wrap{ max-width:1100px; margin:auto;}
+
+.kicker{
+  font-family:Orbitron; letter-spacing:.2em; font-size:12px; color:#aaa;
+}
+.h2{
+  font-family:Orbitron; letter-spacing:.08em; font-size:32px;
+}
+.lead{ color:var(--muted); max-width:70ch;}
+
+.imageBox{
+  margin-top:20px;
+  height:400px;
+  border:2px dashed #444;
+  display:grid; place-items:center;
+  border-radius:20px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:16px;
+}
+
+.card{
+  background:#0a0f22;
+  border-radius:20px;
+  padding:16px;
+  border:1px solid #1a2244;
+  transition:.3s;
+}
+.card:hover{ transform:translateY(-6px); }
+
+.cardTitle{
+  font-family:Orbitron;
+  letter-spacing:.12em;
+}
+.red{color:var(--red)} .blue{color:var(--blue)} .gold{color:var(--gold)}
+.purple{color:var(--purple)} .gray{color:var(--gray)}
+
+.imgBox{
+  margin-top:10px;
+  height:120px;
+  border:1px dashed #333;
+  display:grid; place-items:center;
+  border-radius:12px;
+  color:#777;
+}
+
+.story{
+  background:#0a0f22;
+  padding:18px;
+  border-radius:18px;
+  border:1px solid #1a2244;
+  margin-top:14px;
+}
+
+.footer{
+  background:black;
+  padding:30px;
+  text-align:center;
+  font-weight:700;
+  color:#aaa;
+}
+
+/* reveal animation */
+.reveal{ opacity:0; transform:translateY(30px); transition:.8s;}
+.reveal.show{ opacity:1; transform:none;}
+</style>
+
+<!-- ======================= -->
+<!-- SCRIPT -->
+<!-- ======================= -->
+<script>
+/* reveal on scroll */
+const obs = new IntersectionObserver(e=>{
+  e.forEach(x=>{
+    if(x.isIntersecting) x.target.classList.add("show");
+  });
+},{threshold:0.1});
+document.querySelectorAll(".reveal").forEach(el=>obs.observe(el));
+
+/* simple background particles */
+const c = document.getElementById("mm-bg");
+const ctx = c.getContext("2d");
+function resize(){ c.width=innerWidth; c.height=innerHeight; }
+resize(); addEventListener("resize", resize);
+
+let pts = Array.from({length:80}, ()=>({
+  x:Math.random()*c.width,
+  y:Math.random()*c.height,
+  vx:(Math.random()-.5)*0.3,
+  vy:(Math.random()-.5)*0.3
+}));
+
+function loop(){
+  ctx.clearRect(0,0,c.width,c.height);
+  ctx.fillStyle="rgba(100,120,255,0.6)";
+  for(let p of pts){
+    p.x+=p.vx; p.y+=p.vy;
+    if(p.x<0||p.x>c.width) p.vx*=-1;
+    if(p.y<0||p.y>c.height) p.vy*=-1;
+    ctx.beginPath();
+    ctx.arc(p.x,p.y,1.2,0,Math.PI*2);
+    ctx.fill();
+  }
+  requestAnimationFrame(loop);
+}
+loop();
+</script>
+
+<!--
+IMAGES TO ADD:
+assets/robot/full.png
+assets/robot/shooter.png
+assets/robot/intake.png
+assets/robot/chassis.png
+assets/robot/drivetrain.png
+-->
+
+</body>
+</html>

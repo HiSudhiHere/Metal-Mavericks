@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contact | Metal Mavericks FTC #24905</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
+</head>
+
+<body>
+<canvas id="mm-bg"></canvas>
+<!-- NAVBAR -->
+<header class="navWrap">
+  <nav class="nav">
+    <a class="brand" href="index.html">
+      <span class="brandMark"></span>
+      <span class="brandText">METAL MAVERICKS</span>
+      <span class="brandSub">FTC #24905</span>
+    </a>
+    <div class="links">
+      <a class="link" href="index.html">Home</a>
+      <a class="link" href="engineering.html">Engineering</a>
+      <a class="link" href="programming.html">Programming</a>
+      <a class="link" href="outreach.html">Outreach</a>
+      <a class="link isActive" href="contact.html">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main class="page">
+
+<!-- The HIGHLIGHTED NAME OF DIFFERENT PAGE -->
+  <center style="background-color: #3b1a44; padding: 20px;">
+      <div class="heroTitlePlate popIn">
+        <h1 class="heroTitle">
+          CONTACT
+        </h1>
+        <div class="heroMeta">
+          <div class="heroTag">Get in touch</div>
+        </div>
+        <div class="heroSub">
+        Sponsor inquiries, collaboration, mentoring, outreach partnerships — we’d love to connect.
+        </div>
+      </center>
+
+<!-- CONTACT CARDS -->
+<section class="section sectionSlate">
+  <div class="wrap">
+    <div class="sectionHead reveal">
+      <div class="kicker">LINKS</div>
+      <h2 class="h2">Official Team Channels</h2>
+    </div>
+
+    <div class="grid2">
+      <div class="card reveal">
+        <h3 class="cardTitle blue">Instagram</h3>
+        <p class="muted">Link: https://www.instagram.com/metal_mavericks_24905</p>
+        <!--<div class="miniNote"></div>-->
+      </div>
+
+      <div class="card reveal">
+        <h3 class="cardTitle red">Gmail</h3>
+        <p class="muted">Link: metalmavericks24905@gmail.com</p>
+        <!--<div class="miniNote">Add email later</div>-->
+      </div>
+
+      <!--<div class="card reveal">
+        <h3 class="cardTitle gold">LinkedIn</h3>
+        <p class="muted">Link: “_____”</p>
+        <div class="miniNote">Add URL later</div>
+      </div>-->
+
+      <div class="card reveal">
+        <h3 class="cardTitle purple">FIRST / FTC</h3>
+        <p class="muted">Link: https://ftcscout.org/teams/24905</p>
+        <!--<div class="miniNote"></div>-->
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUICK INFO -->
+<section class="section sectionDark">
+  <div class="wrap">
+    <div class="sectionHead reveal">
+      <div class="kicker">DETAILS</div>
+      <h2 class="h2">Team Info</h2>
+    </div>
+
+    <div class="story reveal">
+      <strong>Team:</strong> Metal Mavericks<br/>
+      <strong>FTC Team Number:</strong> #24905<br/>
+      <strong>Location:</strong> Gurugram, Haryana<br/>
+      <strong>Season:</strong> 2025–2026
+    </div>
+
+    <div class="story reveal">
+      <strong>Sponsorship:</strong> If you’d like to support our season or mentor us, please reach out through the links above.
+      We can share our portfolio, outreach log, and competition updates.
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div>
+    <strong>METAL MAVERICKS</strong><br/>
+    FTC #24905
+  </div>
+  <div>© 2025–2026 Metal Mavericks</div>
+</footer>
+
+</main>
+
+<!-- ================= STYLE ================= -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800;900&family=Inter:wght@400;600;800&display=swap');
+
+    /* HERO */
+    .hero{
+      position:relative;
+      min-height: 200px;
+      padding-top: 96px;
+      display:grid;
+      place-items:center;
+      overflow:hidden;
+      z-index:1;
+      background:
+        radial-gradient(900px 520px at 10% 10%, rgba(78, 74, 30, 0.16), transparent 55%),
+        radial-gradient(900px 520px at 90% 0%, rgba(0,0,0,.22), transparent 60%),
+        linear-gradient(180deg, #9b9b9b, #000000);
+      border-bottom: 6px solid rgba(0,0,0,.24);
+    }
+
+    .heroMarquee{
+      position:absolute;
+      inset:0;
+      pointer-events:none;
+      opacity: .22;
+      mix-blend-mode: multiply;
+      filter: contrast(1.05);
+    }
+    .marqueeRow{
+      position:absolute;
+      left:-20%;
+      top: 18%;
+      white-space:nowrap;
+      font-family: Orbitron, Inter, sans-serif;
+      font-weight: 900;
+      font-size: clamp(22px, 3vw, 44px);
+      letter-spacing:.14em;
+      color: rgba(0,0,0,.88);
+      transform: rotate(-6deg);
+      animation: marquee 14s linear infinite;
+    }
+    .marqueeRow2{
+      top: 56%;
+      opacity: .9;
+      animation-duration: 18s;
+      transform: rotate(7deg);
+    }
+    @keyframes marquee{
+      0%{ transform: translateX(0) rotate(-6deg); }
+      100%{ transform: translateX(-40%) rotate(-6deg); }
+    }
+    @keyframes marquee2{
+      0%{ transform: translateX(0) rotate(7deg); }
+      100%{ transform: translateX(-40%) rotate(7deg); }
+    }
+
+    .heroInner{
+      position:relative;
+      z-index:2;
+      width:min(var(--max), 92vw);
+      display:grid;
+      gap: 18px;
+      justify-items:center;
+      text-align:center;
+      padding: 26px 10px 34px 10px;
+    }
+
+    .heroTitlePlate{
+      background: rgba(114, 8, 159, 0.86);
+      border: 1px solid rgba(70, 56, 18, 0.86);
+      border-radius: 28px;
+      padding: 25px 25px 20px 20px;
+      box-shadow: 0 22px 70px rgba(0,0,0,.45);
+      max-width: 1000px;
+    }
+    .heroTitle{
+      margin:0;
+      font-family: Orbitron, Inter, sans-serif;
+      font-weight: 900;
+      letter-spacing: .12em;
+      font-size: clamp(44px, 7.2vw, 112px);
+      line-height: .88;
+      color: #ffffff;
+      text-transform: uppercase;
+    }
+
+    .heroMeta{
+      display:flex;
+      gap: 10px;
+      justify-content:center;
+      align-items:baseline;
+      margin-top: 10px;
+    }
+    .heroTag{
+      font-family: Orbitron, Inter, sans-serif;
+      font-weight: 900;
+      letter-spacing:.14em;
+      font-size: 12px;
+      padding: 8px 10px;
+      border-radius: 999px;
+      background: rgba(149, 25, 154, 0.662);
+      border: 1px solid rgba(160, 45, 172, 0.632);
+      color: rgba(255,255,255,.92);
+    }
+    .heroNum{
+      font-family: Orbitron, Inter, sans-serif;
+      font-weight: 900;
+      letter-spacing:.08em;
+      font-size: 18px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(255,43,58,.18);
+      border: 1px solid rgba(255,43,58,.26);
+      color: rgba(255,255,255,.95);
+    }
+    .heroSub{
+      margin-top: 10px;
+      font-size: 14px;
+      color: rgba(255,255,255,.82);
+      letter-spacing:.04em;
+    }
+
+    .heroLogoCard{
+      width: min(720px, 92vw);
+      background: rgba(167, 43, 192, 0.1);
+      border: 1px solid rgba(0,0,0,.22);
+      border-radius: 24px;
+      padding: 16px;
+      box-shadow: 0 18px 50px rgba(0,0,0,.34);
+      transform-style: preserve-3d;
+    }
+
+/**hehehe*/
+
+:root{
+  --bg:#05060b;
+  --card:#0b1022;
+  --text:#f3f6ff;
+  --muted:#aab2c8;
+  --blue:#2b6bff;
+  --red:#ff2b3a;
+  --gold:#f6c945;
+  --purple:#a56bff;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+
+#mm-bg{
+  position:fixed; inset:0; z-index:0;
+  opacity:.18;
+}
+
+.page{ position:relative; z-index:1; padding-top:100px; }
+
+.navWrap{
+  position:fixed; top:0; left:0; right:0; z-index:10;
+  background:rgba(0,0,0,.8);
+  padding:12px;
+}
+.nav{
+  max-width:1100px; margin:auto;
+  display:flex; justify-content:space-between; align-items:center;
+}
+.brand{
+  font-family:Orbitron;
+  letter-spacing:.12em;
+  font-weight:900;
+  color:white;
+  text-decoration:none;
+}
+.links a{
+  margin-left:14px;
+  text-decoration:none;
+  color:#ccc;
+  font-weight:700;
+}
+.links .isActive{ color:var(--purple); }
+
+.section{ padding:60px 16px; }
+.sectionDark{background: rgba(114, 8, 159, 0.86);}
+.sectionSlate{ background:#0b1022; }
+
+.wrap{ max-width:1100px; margin:auto; }
+
+.kicker{
+  font-family:Orbitron;
+  letter-spacing:.2em;
+  font-size:12px;
+  color:#aaa;
+}
+.h2{
+  font-family:Orbitron;
+  letter-spacing:.08em;
+  font-size:30px;
+}
+.lead{ color:var(--muted); max-width:75ch; line-height:1.6; }
+
+.grid2{
+  display:grid;
+  grid-template-columns:repeat(1,1fr);
+  gap:16px;
+}
+
+.card{
+  background:#0a0f22;
+  border-radius:18px;
+  padding:16px;
+  border:1px solid #1a2244;
+  transition:.3s;
+}
+.card:hover{ transform:translateY(-6px); }
+
+.cardTitle{
+  font-family:Orbitron;
+  letter-spacing:.12em;
+  margin:0 0 10px 0;
+  font-size:16px;
+}
+
+.blue{ color:var(--blue); }
+.red{ color:var(--red); }
+.gold{ color:var(--gold); }
+.purple{ color:var(--purple); }
+
+.muted{ color:#cdd5f0; font-weight:700; }
+
+.story{
+  background:#0a0f22;
+  padding:18px;
+  border-radius:18px;
+  border:1px solid #1a2244;
+  margin-top:14px;
+  line-height:1.7;
+  color:#d6dcf3;
+}
+
+.miniNote{
+  margin-top:10px;
+  padding:10px;
+  border-radius:12px;
+  border:1px dashed #333;
+  color:#888;
+  font-weight:700;
+  background:rgba(255,255,255,.02);
+}
+
+.footer{
+  background:black;
+  padding:30px;
+  text-align:center;
+  color:#aaa;
+  font-weight:700;
+}
+
+.reveal{ opacity:0; transform:translateY(30px); transition:.8s; }
+.reveal.show{ opacity:1; transform:none; }
+
+@media (max-width:900px){
+  .grid2{ grid-template-columns:1fr; }
+}
+</style>
+
+<!-- ================= SCRIPT ================= -->
+<script>
+/* reveal on scroll */
+const obs = new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting) e.target.classList.add("show");
+  });
+},{threshold:0.1});
+document.querySelectorAll(".reveal").forEach(el=>obs.observe(el));
+
+/* background particles */
+const c = document.getElementById("mm-bg");
+const ctx = c.getContext("2d");
+function resize(){ c.width = innerWidth; c.height = innerHeight; }
+resize(); addEventListener("resize", resize);
+
+let pts = Array.from({length:70}, ()=>({
+  x: Math.random()*c.width,
+  y: Math.random()*c.height,
+  vx:(Math.random()-.5)*0.3,
+  vy:(Math.random()-.5)*0.3
+}));
+
+function loop(){
+  ctx.clearRect(0,0,c.width,c.height);
+  ctx.fillStyle = "rgba(162,107,255,0.6)";
+  for(const p of pts){
+    p.x += p.vx; p.y += p.vy;
+    if(p.x<0 || p.x>c.width) p.vx *= -1;
+    if(p.y<0 || p.y>c.height) p.vy *= -1;
+    ctx.beginPath();
+    ctx.arc(p.x,p.y,1.2,0,Math.PI*2);
+    ctx.fill();
+  }
+  requestAnimationFrame(loop);
+}
+loop();
+</script>
+
+<!--
+IMAGES TO ADD:
+assets/contact/banner.png (optional)
+-->
+
+</body>
+</html>

@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Outreach | Metal Mavericks FTC #24905</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
+</head>
+
+<body>
+
+<canvas id="mm-bg"></canvas>
+
+<!-- NAVBAR -->
+<header class="navWrap">
+  <nav class="nav">
+    <a class="brand" href="index.html">
+      <span class="brandMark"></span>
+      <span class="brandText">METAL MAVERICKS</span>
+      <span class="brandSub">FTC #24905</span>
+    </a>
+    <div class="links">
+      <a class="link" href="index.html">Home</a>
+      <a class="link" href="engineering.html">Engineering</a>
+      <a class="link" href="programming.html">Programming</a>
+      <a class="link isActive" href="outreach.html" style="color: green;">Outreach</a>
+      <a class="link" href="contact.html">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main class="page">
+
+<!-- The HIGHLIGHTED NAME OF DIFFERENT PAGE -->
+  <center style="background-color: #27441a; padding: 20px;">
+      <div class="heroTitlePlate popIn">
+        <h1 class="heroTitle">
+          OUTREACH
+        </h1>
+        <div class="heroMeta">
+          <div class="heroTag">Community Impact</div>
+        </div>
+        <div class="heroSub">
+        Our outreach focuses on spreading STEM, mentoring, and making robotics accessible through FTC.
+        </div>
+      </center>
+
+<!-- OUTREACH CARDS -->
+<section class="section sectionSlate">
+  <div class="wrap">
+    <div class="sectionHead reveal">
+      <div class="kicker">INITIATIVES</div>
+      <h2 class="h2">Our Work</h2>
+    </div>
+
+    <div class="grid">
+
+      <div class="card reveal" onclick="openModal(0)">
+        <h3 class="cardTitle" style="color: #2b6bff;">Sapno Ke Pankh (NGO)</h3><hr>
+        <p>
+          Introducing underprivileged children to robotics and FIRST, through an engaging presentation and fun activities.
+        </p>
+        <div style="display: grid;grid-template-columns: 1fr 1fr; ">
+          <img class="imgBox" src="images/sapnokepankh.png">
+          <img class="imgBox" src="images/sapnokepankh2.png">
+        </div>
+      </div>
+
+      <div class="card reveal" onclick="openModal(1)">
+        <h3 class="cardTitle gold">IIT Gandhinagar</h3><hr>
+        <p>Our collaborative Outreach with Gujurat Tech Titan at IIT Gandhinagar</p>
+        <div style="display: grid;grid-template-columns: 1fr 1fr; ">
+          <img class="imgBox" src="images/IITG1.png">
+          <img class="imgBox" src="images/IITG2.png">
+        </div>
+      </div>
+
+      <!--<div class="card reveal" onclick="openModal(2)">
+        <h3 class="cardTitle purple">Community STEM Sessions</h3>
+        <p>
+          Teaching fundamentals of robotics, teamwork, and problem solving.
+        </p>
+        <div class="imgBox">[ image here ]</div>
+      </div>
+
+      <div class="card reveal" onclick="openModal(3)">
+        <h3 class="cardTitle gray">Future Outreach</h3>
+        <p>
+          Placeholder for new events and initiatives you’ll add.
+        </p>
+        <div class="imgBox">[ image here ]</div>
+      </div>-->
+
+    </div>
+  </div>
+</section>
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+  <div class="modalContent">
+    <button class="closeBtn" onclick="closeModal()">✕</button>
+    <h3 id="modalTitle"></h3>
+    <p id="modalText"></p>
+    <p id="modalText2"></p>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div>
+    <strong>METAL MAVERICKS</strong><br/>
+    FTC #24905
+  </div>
+  <div>© 2025–2026 Metal Mavericks</div>
+</footer>
+
+</main>
+
+<!-- ================= STYLE ================= -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800;900&family=Inter:wght@400;600;800&display=swap');
+/**herororororor*/
+    /* HERO */
+    .hero{
+      position:relative;
+      min-height: 200px;
+      padding-top: 96px;
+      display:grid;
+      place-items:center;
+      overflow:hidden;
+      z-index:1;
+      background:
+        radial-gradient(900px 520px at 10% 10%, rgba(78, 74, 30, 0.16), transparent 55%),
+        radial-gradient(900px 520px at 90% 0%, rgba(0,0,0,.22), transparent 60%),
+        linear-gradient(180deg, #9b9b9b, #000000);
+      border-bottom: 6px solid rgba(0,0,0,.24);
+    }
+
+    .heroMarquee{
+      position:absolute;
+      inset:0;
+      pointer-events:none;
+      opacity: .22;
+      mix-blend-mode: multiply;
+      filter: contrast(1.05);
+    }
+    .marqueeRow{
+      position:absolute;
+      left:-20%;
+      top: 18%;
+      white-space:nowrap;
+      font-family: Orbitron, Inter, sans-serif;
+      font-weight: 900;
+      font-size: clamp(22px, 3vw, 44px);
+      letter-spacing:.14em;
+      color: rgba(0,0,0,.88);
+      transform: rotate(-6deg);
+      animation: marquee 14s linear infinite;
+    }
+    .marqueeRow2{
+      top: 56%;
+      opacity: .9;
+      animation-duration: 18s;
+      transform: rotate(7deg);
+    }
+    @keyframes marquee{
+      0%{ transform: translateX(0) rotate(-6deg); }
+      100%{ transform: translateX(-40%) rotate(-6deg); }
+    }
+    @keyframes marquee2{
+      0%{ transform: translateX(0) rotate(7deg); }
+      100%{ transform: translateX(-40%) rotate(7deg); }
+    }
+
+    .heroInner{
+      position:relative;
+      z-index:2;
+      width:min(var(--max), 92vw);
+      display:grid;
+      gap: 18px;
+      justify-items:center;
+      text-align:center;
+      padding: 26px 10px 34px 10px;
+    }
+
+    .heroTitlePlate{
+      background: rgba(8, 159, 21, 0.86);
+      border: 1px solid rgba(70, 56, 18, 0.86);
+      border-radius: 28px;
+      padding: 25px 25px 20px 20px;
+      box-shadow: 0 22px 70px rgba(0,0,0,.45);
+      max-width: 1000px;
+    }
+    .heroTitle{
+      margin:0;
+      font-family: Orbitron, Inter, sans-serif;
+      font-weight: 900;
+      letter-spacing: .12em;
+      font-size: clamp(44px, 7.2vw, 112px);
+      line-height: .88;
+      color: #ffffff;
+      text-transform: uppercase;
+    }
+
+    .heroMeta{
+      display:flex;
+      gap: 10px;
+      justify-content:center;
+      align-items:baseline;
+      margin-top: 10px;
+    }
+    .heroTag{
+      font-family: Orbitron, Inter, sans-serif;
+      font-weight: 900;
+      letter-spacing:.14em;
+      font-size: 12px;
+      padding: 8px 10px;
+      border-radius: 999px;
+      background: rgba(201, 212, 41, 0.662);
+      border: 1px solid rgba(87, 149, 163, 0.632);
+      color: rgba(255,255,255,.92);
+    }
+    .heroNum{
+      font-family: Orbitron, Inter, sans-serif;
+      font-weight: 900;
+      letter-spacing:.08em;
+      font-size: 18px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(255,43,58,.18);
+      border: 1px solid rgba(255,43,58,.26);
+      color: rgba(255,255,255,.95);
+    }
+    .heroSub{
+      margin-top: 10px;
+      font-size: 14px;
+      color: rgba(255,255,255,.82);
+      letter-spacing:.04em;
+    }
+
+    .heroLogoCard{
+      width: min(720px, 92vw);
+      background: rgba(255,255,255,.10);
+      border: 1px solid rgba(0,0,0,.22);
+      border-radius: 24px;
+      padding: 16px;
+      box-shadow: 0 18px 50px rgba(0,0,0,.34);
+      transform-style: preserve-3d;
+    }
+
+/**heheh he eh eh eheh*/
+:root{
+  --bg:#05060b;
+  --card:#0b1022;
+  --text:#f3f6ff;
+  --muted:#aab2c8;
+  --blue:#2b6bff;
+  --gold:#f6c945;
+  --purple:#a56bff;
+  --gray:#9aa3b2;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+
+#mm-bg{
+  position:fixed; inset:0; z-index:0; opacity:.18;
+}
+
+.page{ position:relative; z-index:1; padding-top:100px;}
+
+.navWrap{
+  position:fixed; top:0; left:0; right:0;
+  background:rgba(0,0,0,.8);
+  padding:12px; z-index:10;
+}
+
+.nav{
+  max-width:1100px; margin:auto;
+  display:flex; justify-content:space-between; align-items:center;
+}
+
+.brand{
+  font-family:Orbitron;
+  letter-spacing:.12em;
+  font-weight:900;
+  color:white;
+  text-decoration:none;
+}
+
+.links a{
+  margin-left:14px;
+  text-decoration:none;
+  color:#ccc;
+  font-weight:700;
+}
+
+.section{ padding:60px 16px; }
+.sectionDark{ background:#05060f;}
+.sectionSlate{ background:#0b1022;}
+
+.wrap{ max-width:1100px; margin:auto;}
+
+.kicker{
+  font-family:Orbitron; letter-spacing:.2em; font-size:12px; color:#aaa;
+}
+.h2{
+  font-family:Orbitron; letter-spacing:.08em; font-size:30px;
+}
+.lead{ color:var(--muted); max-width:70ch;}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:16px;
+}
+
+.card{
+  background:#255e24;
+  border-radius:18px;
+  padding:16px;
+  border:1px solid #1a2244;
+  transition:.3s;
+  cursor:pointer;
+  width: 500px;
+
+}
+.card:hover{ transform:translateY(-6px); }
+
+.cardTitle{
+  font-family:Orbitron;
+  letter-spacing:.12em;
+}
+.blue{color:var(--blue)}
+.gold{color:var(--gold)}
+.purple{color:var(--purple)}
+.gray{color:var(--gray)}
+
+.imgBox{
+  margin-top:10px;
+  height:140px;
+  border:1px dashed #333;
+  border-radius:12px;
+  color:#777;
+}
+
+/* Modal */
+.modal{
+  position:fixed; inset:0;
+  background:rgba(0,0,0,.7);
+  display:none;
+  justify-content:center;
+  align-items:center;
+  z-index:50;
+}
+.modalContent{
+  background:#0b1022;
+  border-radius:20px;
+  padding:24px;
+  max-width:600px;
+  border:1px solid #1a2244;
+}
+.closeBtn{
+  float:right;
+  background:none;
+  border:none;
+  color:white;
+  font-size:20px;
+  cursor:pointer;
+}
+
+.footer{
+  background:black;
+  padding:30px;
+  text-align:center;
+  color:#aaa;
+  font-weight:700;
+}
+
+/* reveal */
+.reveal{ opacity:0; transform:translateY(30px); transition:.8s;}
+.reveal.show{ opacity:1; transform:none;}
+</style>
+
+<!-- ================= SCRIPT ================= -->
+<script>
+/* reveal */
+const obs=new IntersectionObserver(e=>{
+  e.forEach(x=>x.isIntersecting&&x.target.classList.add("show"));
+},{threshold:.1});
+document.querySelectorAll(".reveal").forEach(el=>obs.observe(el));
+
+/* background */
+const c=document.getElementById("mm-bg");
+const ctx=c.getContext("2d");
+function resize(){c.width=innerWidth;c.height=innerHeight;}
+resize();addEventListener("resize",resize);
+
+let pts=Array.from({length:70},()=>({
+  x:Math.random()*c.width,
+  y:Math.random()*c.height,
+  vx:(Math.random()-.5)*.3,
+  vy:(Math.random()-.5)*.3
+}));
+
+function loop(){
+  ctx.clearRect(0,0,c.width,c.height);
+  ctx.fillStyle="rgba(246,201,69,.6)";
+  for(let p of pts){
+    p.x+=p.vx;p.y+=p.vy;
+    if(p.x<0||p.x>c.width)p.vx*=-1;
+    if(p.y<0||p.y>c.height)p.vy*=-1;
+    ctx.beginPath();
+    ctx.arc(p.x,p.y,1.2,0,Math.PI*2);
+    ctx.fill();
+  }
+  requestAnimationFrame(loop);
+}
+loop();
+
+/* modal content */
+const data = [
+  {
+    title: "Sapno Ke Pankh (NGO)",
+    text: "As part of our community outreach efforts, our team visited a local NGO (Sapno Ke Pankh) to introduce students and members to robotics and the FIRST Tech Challenge. We explained the fundamentals of robotics, the objectives of FTC, and how engineering and teamwork come together in competitive robotics. To make the session interactive, we allowed participants to drive our robot under supervision.",
+    text2: "Through this initiative, we aimed to spread awareness about FIRST, inspire interest in robotics, and make engineering accessible to a wider community. The outreach reinforced our commitment to Gracious Professionalism® by sharing knowledge openly and encouraging learning through experience"
+  },
+  {
+    title: "IIT Gandhinagar Session",
+    text: "Our first visit to IIT Gandhinagar marked an important milestone in our learning journey as the Metal Mavericks, giving us firsthand exposure to advanced engineering and research culture. We interacted with faculty and students, explored research facilities and laboratories, and learned how theoretical concepts are transformed into real-world technological applications.",
+    text2: "The visit highlighted the importance of interdisciplinary collaboration, design thinking, precision, and testing the principles that strongly align with our work in FTC robotics. Observing ongoing innovation projects helped us reflect on our own progress and identify areas for technical and strategic improvement. This experience motivated us to aim higher in STEM, innovation, and competitive excellence"
+  },
+  {
+    title: "Community STEM Sessions",
+    text: "We conducted sessions explaining robotics basics, teamwork, and problem solving to students and beginners.",
+    text2: ""
+  },
+  {
+    title: "Future Outreach",
+    text: "Placeholder for new outreach events, workshops, mentoring sessions, and collaborations.",
+    text2: ""
+  }
+];
+
+function openModal(i){
+  document.getElementById("modalTitle").innerText = data[i].title;
+  document.getElementById("modalText").innerText = data[i].text;
+  document.getElementById("modalText2").innerText = data[i].text2;
+
+  document.getElementById("modal").style.display="flex";
+}
+function closeModal(){
+  document.getElementById("modal").style.display="none";
+}
+</script>
+
+<!--
+IMAGES TO ADD:
+assets/outreach/ngo.png
+assets/outreach/school.png
+assets/outreach/community.png
+-->
+
+</body>
+</html>
